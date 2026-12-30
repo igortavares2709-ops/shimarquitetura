@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://igortavares2709-ops.github.io/shimarquitetura/sitemap.xml
